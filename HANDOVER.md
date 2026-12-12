@@ -1,7 +1,10 @@
 # Need Compass — HANDOVER.md
 
-**Állapot:** Első működőképes verzió elkészült (statikus webalkalmazás GitHub Pages-re).  
-**Utolsó módosítás:** 2026-12-12
+**Állapot:** Feltöltve GitHubra és élesítve GitHub Pages-en.  
+**Utolsó módosítás:** 2026-12-12  
+**GitHub repository:** https://github.com/maronp/need-compass  
+**Élő alkalmazás (HTTPS):** https://maronp.github.io/need-compass/  
+**Google Drive mappa:** `Crafting Table G / Need Compass` (`1S9KSw-A5ILmybBTXqPRIKazx0WZDo-kj`)
 
 ## Mit csinál
 Telefonra tervezett, térkép nélküli gyalogos iránytű. A beírt kulcsszó alapján megkeresi a legközelebbi, éppen nyitva lévő helyet (`Place.searchByText`, `isOpenNow: true`), gyalogos útvonalat tervez (`Route.computeRoutes`, `WALKING`), és egyetlen iránytűvel mutatja, merre kell sétálni. Ha a felhasználó 18 méternél jobban letér az útvonalról vagy tovább sétál, automatikusan újratervez és visszafordít.
@@ -13,5 +16,5 @@ Telefonra tervezett, térkép nélküli gyalogos iránytű. A beírt kulcsszó a
 - `README.md` – GitHub Pages telepítési és Maps Demo Key igénylési útmutató
 
 ## Nyitott pontok / élő teszt
-- Valós telefonon, HTTPS-en (GitHub Pages) szükséges kipróbálni a GPS-t és az iránytű szenzort.
-- API kulcsot a felületen a Beállítások ablakban kell megadni (`localStorage`-ban tárolódik, nincs a kódban).
+- Valós telefonon a https://maronp.github.io/need-compass/ címen szükséges kipróbálni a GPS-t és az iránytű szenzort.
+- Google Maps API kulcsot (vagy ingyenes Maps Demo Key-t) a jobb felső fogaskerék ikonra kattintva kell megadni (`localStorage`-ban tárolódik, nincs a kódban).
