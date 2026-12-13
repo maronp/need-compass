@@ -1,6 +1,6 @@
 'use strict';
 
-const STORAGE_KEY_API = 'bord_iranytu_gmaps_key';
+const STORAGE_KEY_API = 'need_compass_gmaps_key';
 const REROUTE_THRESHOLD_METERS = 18; // 15-20 m közötti automatikus újratervezési határ
 const REROUTE_COOLDOWN_MS = 6000;
 const LOOKAHEAD_METERS = 12;
@@ -111,17 +111,20 @@ function loadGoogleMaps() {
     const existing = document.getElementById('gmaps-script');
     if (existing) existing.remove();
 
+    window.__gmapsReady = () => {
+      delete window.__gmapsReady;
+      state.mapsLoaded = true;
+      resolve();
+    };
+
     const script = document.createElement('script');
     script.id = 'gmaps-script';
     script.async = true;
     script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(
       key
-    )}&loading=async&libraries=places,routes,core&language=hu&region=hu`;
-    script.onload = () => {
-      state.mapsLoaded = true;
-      resolve();
-    };
+    )}&loading=async&libraries=places,routes,core&language=hu&region=hu&callback=__gmapsReady`;
     script.onerror = () => {
+      delete window.__gmapsReady;
       state.mapsPromise = null;
       reject(new Error('A Google Maps nem tölthető be. Ellenőrizd a kulcsot.'));
     };
@@ -511,3 +514,20 @@ els.btnClearKey.addEventListener('click', () => {
   state.mapsLoaded = false;
   state.mapsPromise = null;
 });
+
+function initKeyFromHash() {
+  if (!window.location.hash || !window.location.hash.startsWith('#key=')) return;
+  try {
+    const val = decodeURIComponent(window.location.hash.slice(5)).trim();
+    if (val) {
+      localStorage.setItem(STORAGE_KEY_API, val);
+      state.mapsLoaded = false;
+      state.mapsPromise = null;
+    }
+  } catch {
+    // Érvénytelen kulcsformátum az URL-ben
+  }
+  history.replaceState(null, '', window.location.pathname + window.location.search);
+}
+
+initKeyFromHash();

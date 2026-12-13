@@ -1,4 +1,4 @@
-# Need Compass — BORD Strike Team
+# Need Compass
 
 Mobilra tervezett, térkép nélküli gyalogos iránytű webalkalmazás. Megkeresi a legközelebbi, éppen nyitva lévő helyet, és egyetlen iránytűvel mutatja, merre sétálj.
 

@@ -1,9 +1,9 @@
 :root {
-  --bord-fekete: #000000;
-  --bord-feher: #FFFFFF;
-  --bord-szurke: #EBEBEB;
-  --bord-narancs: #FF4D00;
-  --bord-halvany: #666666;
+  --color-ink: #000000;
+  --color-bg: #FFFFFF;
+  --color-muted-bg: #EBEBEB;
+  --color-accent: #FF4D00;
+  --color-muted: #666666;
 }
 
 *,
@@ -16,8 +16,8 @@ html,
 body {
   margin: 0;
   padding: 0;
-  background: var(--bord-feher);
-  color: var(--bord-fekete);
+  background: var(--color-bg);
+  color: var(--color-ink);
   font-family: "Inter", "Segoe UI", sans-serif;
   font-weight: 300;
   font-size: 16px;
@@ -42,7 +42,7 @@ body {
 }
 
 .muted {
-  color: var(--bord-halvany);
+  color: var(--color-muted);
 }
 
 /* Felső sáv */
@@ -62,9 +62,9 @@ body {
   width: 42px;
   height: 42px;
   border-radius: 21px;
-  border: 1px solid var(--bord-szurke);
-  background: var(--bord-feher);
-  color: var(--bord-fekete);
+  border: 1px solid var(--color-muted-bg);
+  background: var(--color-bg);
+  color: var(--color-ink);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -73,14 +73,14 @@ body {
 }
 
 .icon-pill:active {
-  background: var(--bord-szurke);
+  background: var(--color-muted-bg);
 }
 
 /* Gombok */
 .gomb {
-  background: var(--bord-fekete);
-  color: var(--bord-feher);
-  border: 1px solid var(--bord-fekete);
+  background: var(--color-ink);
+  color: var(--color-bg);
+  border: 1px solid var(--color-ink);
   border-radius: 22px;
   padding: 11px 20px;
   font-family: inherit;
@@ -94,7 +94,7 @@ body {
 
 .gomb.masodlagos {
   background: transparent;
-  color: var(--bord-fekete);
+  color: var(--color-ink);
 }
 
 .gomb:disabled {
@@ -130,10 +130,10 @@ body {
   flex: 1;
   min-width: 0;
   padding: 11px 16px;
-  border: 1px solid var(--bord-fekete);
+  border: 1px solid var(--color-ink);
   border-radius: 22px;
-  background: var(--bord-feher);
-  color: var(--bord-fekete);
+  background: var(--color-bg);
+  color: var(--color-ink);
   font-family: inherit;
   font-size: 16px;
   font-weight: 300;
@@ -141,7 +141,7 @@ body {
 }
 
 .search-input::placeholder {
-  color: var(--bord-halvany);
+  color: var(--color-muted);
 }
 
 .chips {
@@ -151,9 +151,9 @@ body {
 }
 
 .chip {
-  background: var(--bord-szurke);
-  color: var(--bord-fekete);
-  border: 1px solid var(--bord-szurke);
+  background: var(--color-muted-bg);
+  color: var(--color-ink);
+  border: 1px solid var(--color-muted-bg);
   border-radius: 18px;
   padding: 8px 14px;
   font-family: inherit;
@@ -163,18 +163,18 @@ body {
 }
 
 .chip:active {
-  border-color: var(--bord-fekete);
+  border-color: var(--color-ink);
 }
 
 .status-text {
   min-height: 22px;
   margin: 0;
   font-size: 14px;
-  color: var(--bord-halvany);
+  color: var(--color-muted);
 }
 
 .status-text.error {
-  color: var(--bord-narancs);
+  color: var(--color-accent);
 }
 
 /* Iránytű panel */
@@ -227,7 +227,7 @@ body {
 
 .metric-place {
   font-size: 15px;
-  color: var(--bord-halvany);
+  color: var(--color-muted);
 }
 
 .compass-actions {
@@ -239,9 +239,9 @@ body {
 
 /* Dialog */
 .dialog {
-  border: 1px solid var(--bord-fekete);
-  background: var(--bord-feher);
-  color: var(--bord-fekete);
+  border: 1px solid var(--color-ink);
+  background: var(--color-bg);
+  color: var(--color-ink);
   width: min(92vw, 420px);
   padding: 20px;
 }
@@ -272,11 +272,11 @@ body {
 .help-text {
   margin: 0;
   font-size: 13px;
-  color: var(--bord-halvany);
+  color: var(--color-muted);
 }
 
 .help-text a {
-  color: var(--bord-fekete);
+  color: var(--color-ink);
 }
 
 .dialog-actions {
@@ -287,7 +287,7 @@ body {
 
 .divider {
   border: 0;
-  border-top: 1px solid var(--bord-szurke);
+  border-top: 1px solid var(--color-muted-bg);
   width: 100%;
   margin: 4px 0;
 }
