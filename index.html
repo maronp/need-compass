@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#000000">
   <title>Need Compass</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +36,7 @@
       <form id="search-form" class="search-form">
         <label class="cimke muted" for="search-input">Legközelebbi nyitva lévő hely</label>
         <div class="search-row">
-          <input id="search-input" class="search-input" type="search" placeholder="pl. dohánybolt, gyógyszertár..." autocomplete="off" enterkeyhint="search" required>
+          <input id="search-input" class="search-input" type="search" placeholder="pl. dohánybolt, pharmacy, pub..." autocomplete="off" enterkeyhint="search" required>
           <button id="btn-search-submit" class="gomb" type="submit">Keresés</button>
         </div>
       </form>
@@ -57,13 +57,13 @@
       <div class="compass-stage">
         <svg id="compass-svg" class="compass-svg" viewBox="0 0 280 280" aria-hidden="true">
           <!-- Külső vékony kör és beosztások -->
-          <circle cx="140" cy="140" r="126" fill="none" stroke="#EBEBEB" stroke-width="1.5"></circle>
-          <circle cx="140" cy="140" r="92" fill="none" stroke="#EBEBEB" stroke-width="1" stroke-dasharray="2 6"></circle>
+          <circle cx="140" cy="140" r="126" fill="none" stroke="#262626" stroke-width="1.5"></circle>
+          <circle cx="140" cy="140" r="92" fill="none" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="2 6"></circle>
           <!-- Iránytű nyíl: alaphelyzetben felfelé (0 fok) mutat, JS forgatja a séta irányába -->
           <g id="compass-needle" transform="rotate(0 140 140)">
             <polygon points="140,26 160,152 140,136 120,152" fill="#FF4D00"></polygon>
-            <polygon points="140,224 152,152 140,136 128,152" fill="#000000"></polygon>
-            <circle cx="140" cy="140" r="5" fill="#FFFFFF" stroke="#000000" stroke-width="2"></circle>
+            <polygon points="140,224 152,152 140,136 128,152" fill="#FFFFFF"></polygon>
+            <circle cx="140" cy="140" r="5" fill="#000000" stroke="#FFFFFF" stroke-width="2"></circle>
           </g>
         </svg>
       </div>

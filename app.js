@@ -122,7 +122,7 @@ function loadGoogleMaps() {
     script.async = true;
     script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(
       key
-    )}&loading=async&libraries=places,routes,core&language=hu&region=hu&callback=__gmapsReady`;
+    )}&loading=async&libraries=places,routes,core&language=hu&callback=__gmapsReady`;
     script.onerror = () => {
       delete window.__gmapsReady;
       state.mapsPromise = null;
@@ -212,8 +212,6 @@ async function findNearestOpenPlace(query) {
       locationBias: { center: { lat: pos.lat, lng: pos.lng }, radius: 5000 },
       isOpenNow: true,
       rankPreference: 'DISTANCE',
-      language: 'hu',
-      region: 'hu',
       maxResultCount: 5,
     });
 

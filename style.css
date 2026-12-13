@@ -1,9 +1,10 @@
 :root {
-  --color-ink: #000000;
-  --color-bg: #FFFFFF;
-  --color-muted-bg: #EBEBEB;
+  --color-ink: #FFFFFF;
+  --color-bg: #000000;
+  --color-muted-bg: #1C1C1C;
   --color-accent: #FF4D00;
-  --color-muted: #666666;
+  --color-muted: #999999;
+  --color-border: #333333;
 }
 
 *,
@@ -62,7 +63,7 @@ body {
   width: 42px;
   height: 42px;
   border-radius: 21px;
-  border: 1px solid var(--color-muted-bg);
+  border: 1px solid var(--color-border);
   background: var(--color-bg);
   color: var(--color-ink);
   display: inline-flex;
@@ -153,7 +154,7 @@ body {
 .chip {
   background: var(--color-muted-bg);
   color: var(--color-ink);
-  border: 1px solid var(--color-muted-bg);
+  border: 1px solid var(--color-border);
   border-radius: 18px;
   padding: 8px 14px;
   font-family: inherit;
@@ -239,7 +240,7 @@ body {
 
 /* Dialog */
 .dialog {
-  border: 1px solid var(--color-ink);
+  border: 1px solid var(--color-border);
   background: var(--color-bg);
   color: var(--color-ink);
   width: min(92vw, 420px);
@@ -247,7 +248,7 @@ body {
 }
 
 .dialog::backdrop {
-  background: rgba(0, 0, 0, 0.35);
+  background: rgba(0, 0, 0, 0.72);
 }
 
 .dialog-body {
