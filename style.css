@@ -208,10 +208,6 @@ body {
   display: block;
 }
 
-#compass-needle {
-  transition: transform 0.16s linear;
-}
-
 .metrics {
   text-align: center;
   display: flex;
